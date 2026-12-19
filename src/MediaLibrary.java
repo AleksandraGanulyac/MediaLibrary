@@ -12,9 +12,12 @@ public class MediaLibrary {
     }
 
     public void showAllMedia(){
+        int number = 1;
         for(MediaItem item : mediaItems){
-            System.out.println("1. " + item.getClass());
+            System.out.println(number + ". " + item.getClass());
             item.displayInfo();
+            System.out.println();
+            number++;
         }
     }
 

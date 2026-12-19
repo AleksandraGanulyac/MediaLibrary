@@ -10,7 +10,6 @@ public class Book extends MediaItem{
     public void displayInfo(){
         super.displayInfo();
         System.out.println("Количество страниц: " + numberOfPage);
-        System.out.println();
     }
 
     @Override
