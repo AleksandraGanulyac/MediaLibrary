@@ -1,13 +1,24 @@
-public class Book {
-    private String title;
-    private String author;
+public class Book extends MediaItem{
     private int numberOfPage;
-    private int year;
 
     Book(String title, String author, int numberOfPage, int year){
-        this.title = title;
-        this.author = author;
+        super(title, author, year);
         this.numberOfPage = numberOfPage;
-        this.year = year;
+    }
+
+    @Override
+    public void displayInfo(){
+        super.displayInfo();
+        System.out.println("Количество страниц: " + numberOfPage);
+        System.out.println();
+    }
+
+    @Override
+    public int getDuration(){
+        if(numberOfPage <=0 ){
+            System.out.println("Книги не существует");
+            return 0;
+        }
+        return numberOfPage * 3;
     }
 }

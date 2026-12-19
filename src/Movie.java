@@ -1,13 +1,14 @@
-public class Movie {
-    private String name;
-    private String director;
+public class Movie extends MediaItem{
     private int minute;
-    private int year;
 
-    Movie(String name, String director, int minute, int year){
-        this.name = name;
-        this.director = director;
+
+    Movie(String title, String author, int minute, int year){
+        super(title, author, year);
         this.minute = minute;
-        this.year = year;
+    }
+
+    @Override
+    public int getDuration(){
+        return minute;
     }
 }
