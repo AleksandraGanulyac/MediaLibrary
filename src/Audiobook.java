@@ -16,6 +16,6 @@ public class Audiobook extends  MediaItem{
 
     @Override
     public int getDuration(){
-        return 0;
+        return minute;
     }
 }
